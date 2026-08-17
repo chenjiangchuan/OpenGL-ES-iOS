@@ -1,3 +1,5 @@
+
+
 # OpenGL-ES-iOS
 
 这里的Demo都是《OpenGL+ES应用开发实践指南：iOS卷》上的，但是我在代码中添加了详细的注释。
@@ -25,3 +27,4 @@ Demo的原理分析见我的[博客](http://www.oriochan.com/)
 
 ![](https://github.com/chenjiangchuan/OpenGL-ES-iOS/raw/master/picture/05-两个纹理的混合.png)
 
+- 06-多重纹理
